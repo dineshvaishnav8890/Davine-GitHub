@@ -57,3 +57,4 @@ Dinesh Chand Vaishnav
 DevOps Internship – Week 5
 
 **Topic:** Jenkins, CI/CD & GitHub Integration
+# Automated Build Trigger Test
