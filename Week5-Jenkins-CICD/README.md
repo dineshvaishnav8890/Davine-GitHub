@@ -58,3 +58,12 @@ DevOps Internship – Week 5
 
 **Topic:** Jenkins, CI/CD & GitHub Integration
 # Automated Build Trigger Test
+
+## GitHub Webhook Integration
+
+- CI/CD Tool: Jenkins
+- Source Control: GitHub
+- Webhook: Enabled
+- Trigger Event: Push
+- Cloudflare Tunnel: Connected
+- Automatic Build: Testing
