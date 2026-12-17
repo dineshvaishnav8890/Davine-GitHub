@@ -1,0 +1,70 @@
+
+---
+- name: Configure Ubuntu Application Server
+  hosts: webservers
+  become: yes
+
+  tasks:
+
+    - name: Update Ubuntu package cache
+      apt:
+        update_cache: yes
+
+    - name: Install required packages
+      apt:
+        name:
+          - nginx
+          - curl
+          - git
+          - python3
+        state: present
+
+    - name: Create application user
+      user:
+        name: appuser
+        shell: /bin/bash
+        create_home: yes
+        state: present
+
+    - name: Create website directory
+      file:
+        path: /var/www/html
+        state: directory
+        mode: '0755'
+
+    - name: Deploy website homepage
+      copy:
+        dest: /var/www/html/index.html
+        content: |
+          <!DOCTYPE html>
+          <html>
+          <head>
+            <title>Week 6 DevOps Project</title>
+          </head>
+          <body>
+            <h1>Terraform + Ansible Working Successfully!</h1>
+            <p>Ubuntu server configured automatically using Ansible.</p>
+            <h2>Configuration updated through Ansible!</h2>
+          </body>
+          </html>
+        mode: '0644'
+
+    - name: Ensure Nginx is running
+      service:
+        name: nginx
+        state: started
+        enabled: yes
+
+    - name: Verify Nginx process
+      command: pgrep -x nginx
+      register: nginx_status
+      changed_when: false
+
+    - name: Display Nginx status
+      debug:
+        msg: "Nginx is running successfully!"
+
+    - name: Verify website HTTP response
+      uri:
+        url: http://127.0.0.1
+        status_code: 200
