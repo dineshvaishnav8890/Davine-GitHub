@@ -1,0 +1,8 @@
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: week7-dev
+  labels:
+    environment: development
+    project: week7-kubernetes

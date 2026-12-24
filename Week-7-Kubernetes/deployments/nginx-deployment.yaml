@@ -1,0 +1,30 @@
+
+apiVersion: apps/v1
+kind: Deployment
+
+metadata:
+  name: week7-nginx-deployment
+  namespace: week7-dev
+  labels:
+    app: week7-web
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: week7-web
+
+  template:
+    metadata:
+      labels:
+        app: week7-web
+
+    spec:
+      containers:
+        - name: nginx-container
+          image: nginx:1.26-alpine
+
+          ports:
+            - containerPort: 80
+              name: http

@@ -1,0 +1,10 @@
+
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: week7-nginx-config
+  namespace: week7-dev
+data:
+  APP_NAME: "Week 7 Kubernetes Demo"
+  APP_ENV: "Development"
+  LOG_LEVEL: "INFO"
