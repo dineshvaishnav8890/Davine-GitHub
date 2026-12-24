@@ -1,414 +1,1508 @@
 📌 About This Repository
 
-Welcome to my DevOps Internship & Projects Portfolio!
 
-This repository documents my hands-on learning, technical assignments, and practical implementations across DevOps engineering and infrastructure automation.
 
-It demonstrates experience in:
+Welcome to my DevOps Internship \& Projects Portfolio!
 
-🐧 Linux Administration & Shell Scripting
-🐳 Docker & Multi-Container Applications
-⚙️ Jenkins CI/CD Automation
-🏗️ Infrastructure as Code with Terraform
-🤖 Configuration Management with Ansible
-☸️ Kubernetes Administration & Container Orchestration
-🌐 Nginx Web Server Deployment
-🔐 DevOps Security & Troubleshooting
 
-Objective: Develop practical DevOps skills by implementing real-world workflows, automating infrastructure, and managing containerized applications.
+
+This repository serves as a centralized collection of my technical assignments, hands-on implementations, and practical projects developed throughout my DevOps learning journey.
+
+
+
+It demonstrates my practical understanding of modern DevOps practices, infrastructure automation, application deployment, container orchestration, and system administration.
+
+
+
+Core Technical Areas
+
+
+
+🐧 Linux Administration: System management, shell scripting, permissions, and troubleshooting.
+
+
+
+🐳 Containerization: Docker, Docker Compose, image management, and container networking.
+
+
+
+⚙️ CI/CD Automation: Jenkins, GitHub integration, webhooks, and automated testing.
+
+
+
+🏗️ Infrastructure as Code: Terraform, infrastructure provisioning, and reusable modules.
+
+
+
+🤖 Configuration Management: Ansible, inventory management, and automated server configuration.
+
+
+
+☸️ Container Orchestration: Kubernetes, Minikube, Pods, Deployments, and Services.
+
+
+
+🌐 Web Infrastructure: Nginx, reverse proxy, and application hosting.
+
+
+
+🔐 Security \& Troubleshooting: Configuration management, access control, and infrastructure troubleshooting.
+
+
+
+🎯 Repository Objective
+
+
+
+To strengthen practical DevOps engineering skills by designing, implementing, automating, and documenting real-world infrastructure and application deployment workflows.
+
+
+
+📊 Portfolio Overview
+
+
+
+Area
+
+
+
+Projects / Implementations
+
+
+
+Linux Administration
+
+
+
+Linux commands, Bash scripting, automation
+
+
+
+Containerization
+
+
+
+Docker and Docker Compose
+
+
+
+CI/CD
+
+
+
+Jenkins and GitHub Webhooks
+
+
+
+Infrastructure as Code
+
+
+
+Terraform
+
+
+
+Configuration Management
+
+
+
+Ansible
+
+
+
+Container Orchestration
+
+
+
+Kubernetes and Minikube
+
+
+
+Web Server
+
+
+
+Nginx
+
+
+
+Application Development
+
+
+
+Python and Flask
+
+
+
+Database
+
+
+
+MySQL
+
+
+
+Version Control
+
+
+
+Git and GitHub
+
+
 
 📁 Repository Structure
+
+
+
 Davine-GitHub/
+
 │
+
 ├── Davine-GitHub/
+
 │   ├── app.py
+
 │   ├── index.html
+
 │   ├── requirements.txt
+
 │   ├── docs/
+
 │   └── scripts/
+
 │
+
 ├── Docker-Compose-Davine/
+
 │   ├── backend/
+
 │   ├── frontend/
+
 │   ├── docker-compose.yml
+
 │   └── README.md
+
 │
+
 ├── Linux-DevOps-Assignment/
+
 │   ├── backup.sh
+
 │   └── scripts/
+
 │
+
 ├── Week5-Jenkins-CICD/
+
 │   ├── tests/
+
 │   ├── app.py
+
 │   ├── requirements.txt
+
 │   └── README.md
+
 │
+
 ├── Week-6-Terraform-Ansible/
+
 │   ├── terraform/
+
 │   │   ├── modules/
+
 │   │   ├── main.tf
+
 │   │   ├── variables.tf
+
 │   │   └── outputs.tf
+
 │   ├── ansible/
+
 │   │   ├── inventory/
+
 │   │   └── playbooks/
+
 │   ├── docs/
+
 │   ├── screenshots/
+
 │   └── README.md
+
 │
+
 ├── Week-7-Kubernetes/
+
 │   ├── namespaces/
+
 │   ├── pods/
+
 │   ├── deployments/
+
 │   ├── services/
+
 │   ├── configmaps/
+
 │   ├── secrets/
+
 │   ├── screenshots/
+
 │   └── README.md
+
 │
+
 ├── .gitignore
+
 └── README.md
-🚀 Projects Overview
-1. 🐧 Linux & DevOps Fundamentals
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Davine-GitHub
 
-A foundational DevOps project focused on Linux administration, application development, version control, and automation.
 
-Technologies: Linux, Python, HTML, Git, GitHub, Bash
+🚀 Featured Projects
+
+
+
+01\. 🐧 Linux \& DevOps Fundamentals
+
+
+
+Project Repository: Explore Linux \& DevOps Fundamentals
+
+
+
+Overview
+
+
+
+A foundational project focused on Linux-based development, application management, version control, and automation.
+
+
+
+Technology Stack
+
+
+
+Linux Python HTML Bash Git GitHub
+
+
 
 Key Implementations
-Linux command-line operations
-File and directory management
-Git branching and repository management
-Python application development
-Shell scripting and automation
-Project documentation
-2. 🐳 Docker Compose: Multi-Container Application
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Docker-Compose-Davine
 
-Developed a multi-container web application using Docker Compose, integrating Nginx, Flask, and MySQL.
 
-Technologies: Docker, Docker Compose, Python Flask, MySQL 8.0, Nginx
+Linux command-line operations and system navigation.
+
+
+
+File and directory management.
+
+
+
+Git repository initialization and version control.
+
+
+
+Python application development.
+
+
+
+Shell scripting and basic automation.
+
+
+
+Project organization and technical documentation.
+
+
+
+Key Learning Outcome
+
+
+
+Developed foundational knowledge of Linux environments, Git workflows, and application development practices.
+
+
+
+02\. 🐳 Docker Compose – Multi-Container Application
+
+
+
+Project Repository: Explore Docker Compose Project
+
+
+
+Overview
+
+
+
+Designed and deployed a multi-container web application using Docker Compose, integrating a frontend, Flask backend, and MySQL database.
+
+
+
+Technology Stack
+
+
+
+Docker Docker Compose Python Flask MySQL 8.0 Nginx
+
+
 
 Application Architecture
-User / Browser
-      |
-      v
-Nginx Frontend
-      |
-      v
-Flask Backend
-      |
-      v
-MySQL Database
+
+
+
+&#x20;            User / Browser
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;            Nginx Frontend
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;             Flask API
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;             MySQL 8.0
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;            Persistent Volume
+
+
+
 Key Implementations
-Multi-container application deployment
-Dockerfile creation and image management
-Custom Docker networking
-Persistent database storage using volumes
-Environment variable configuration
-Container health checks
-Docker Hub integration
-Run Application
+
+
+
+Created Dockerfiles for application components.
+
+
+
+Orchestrated multiple containers using Docker Compose.
+
+
+
+Configured custom Docker bridge networking.
+
+
+
+Established frontend-to-backend communication.
+
+
+
+Integrated Flask backend with MySQL.
+
+
+
+Implemented persistent database storage using volumes.
+
+
+
+Configured environment variables and container health checks.
+
+
+
+Managed container lifecycle and service dependencies.
+
+
+
+Deployment
+
+
+
 cd Docker-Compose-Davine
- 
+
+
+
 docker compose up -d --build
- 
+
+
+
 docker compose ps
 
-Application URL: http://localhost:8082
 
-3. 💻 Linux Administration & Automation
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Linux-DevOps-Assignment
+Application Endpoint: http://localhost:8082
 
-A practical Linux administration assignment covering system operations, permissions, user management, and Bash automation.
 
-Technologies: Ubuntu, Linux CLI, Bash, Git
+
+Key Learning Outcome
+
+
+
+Gained practical experience in multi-container orchestration, service communication, container networking, and persistent application infrastructure.
+
+
+
+03\. 💻 Linux Administration \& Automation
+
+
+
+Project Repository: Explore Linux DevOps Assignment
+
+
+
+Overview
+
+
+
+A practical Linux administration assignment covering essential system operations, user management, file permissions, process management, and Bash automation.
+
+
+
+Technology Stack
+
+
+
+Ubuntu Linux CLI Bash Git
+
+
 
 Key Implementations
-Linux file and directory operations
-User and group management
-File permissions and ownership
-Process management
-Automated backup scripts
-Git version control
+
+
+
+Linux filesystem navigation and management.
+
+
+
+User and group administration.
+
+
+
+File ownership and permission management.
+
+
+
+Process and service management.
+
+
+
+Bash scripting for repetitive administrative tasks.
+
+
+
+Automated backup script implementation.
+
+
+
+Git-based source code management.
+
+
+
 Execute Backup Script
+
+
+
 cd Linux-DevOps-Assignment
- 
+
+
+
 chmod +x backup.sh
- 
+
+
+
 ./backup.sh
-4. ⚙️ Jenkins CI/CD Pipeline Automation
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Week5-Jenkins-CICD
 
-Implemented a Jenkins-based CI/CD workflow integrated with GitHub for automated application execution and testing.
 
-Technologies: Jenkins, Docker, GitHub Webhooks, Python, Pytest, Cloudflare Tunnel
+Key Learning Outcome
 
-CI/CD Workflow
-Developer Push
-      |
-      v
-GitHub Repository
-      |
-      v
-GitHub Webhook
-      |
-      v
-Jenkins Pipeline
-      |
-      v
-Build & Testing
-      |
-      v
-Build Verification
+
+
+Developed practical Linux administration, command-line troubleshooting, and shell scripting skills.
+
+
+
+04\. ⚙️ Jenkins – CI/CD Pipeline Automation
+
+
+
+Project Repository: Explore Jenkins CI/CD Project
+
+
+
+Overview
+
+
+
+Implemented a Jenkins-based Continuous Integration workflow integrated with GitHub to automate source code retrieval, application execution, and testing.
+
+
+
+Technology Stack
+
+
+
+Jenkins Docker GitHub GitHub Webhooks Python Pytest Cloudflare Tunnel
+
+
+
+CI/CD Pipeline Architecture
+
+
+
+&#x20;       Developer
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;     Git Push Event
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;     GitHub Repository
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;     GitHub Webhook
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;        Jenkins
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;     Source Code Checkout
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;      Build \& Testing
+
+&#x20;           |
+
+&#x20;           v
+
+&#x20;     Pipeline Verification
+
+
+
 Key Implementations
-Jenkins deployment using Docker
-GitHub repository integration
-Automated builds using GitHub Webhooks
-Poll SCM configuration
-Python application execution
-Automated testing using Pytest
-Jenkins Console Output monitoring
-Cloudflare Tunnel integration
 
-Result: Successfully configured automated Jenkins builds triggered by GitHub push events.
 
-5. 🏗️ Terraform & Ansible: Infrastructure Automation
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Week-6-Terraform-Ansible
+Deployed Jenkins using Docker.
 
-Implemented an Infrastructure as Code workflow using Terraform for infrastructure provisioning and Ansible for server configuration.
 
-Technologies: Terraform, Ansible, Docker, Ubuntu 24.04, Nginx, SSH, YAML, HCL
 
-Infrastructure Workflow
-Terraform
-    |
-    v
-Docker Provider
-    |
-    v
-Ubuntu Container
-    |
-    v
-SSH Connectivity
-    |
-    v
-Ansible Playbook
-    |
-    v
-Nginx Installation
-    |
-    v
-Website Deployment
-    |
-    v
-Verification
+Integrated Jenkins with GitHub repository.
+
+
+
+Configured GitHub Webhooks for automated build triggers.
+
+
+
+Configured source code checkout using Git credentials.
+
+
+
+Implemented Python application execution.
+
+
+
+Integrated automated testing using Pytest.
+
+
+
+Monitored pipeline execution through Jenkins Console Output.
+
+
+
+Configured Cloudflare Tunnel for webhook connectivity.
+
+
+
+Project Result
+
+
+
+Successfully configured GitHub push-triggered Jenkins builds and automated application testing.
+
+
+
+Key Learning Outcome
+
+
+
+Gained practical experience in CI workflows, webhook integration, build automation, source code management, and automated testing.
+
+
+
+05\. 🏗️ Terraform \& Ansible – Infrastructure Automation
+
+
+
+Project Repository: Explore Terraform \& Ansible Project
+
+
+
+Overview
+
+
+
+Implemented an Infrastructure as Code workflow using Terraform for infrastructure provisioning and Ansible for automated server configuration and application deployment.
+
+
+
+Technology Stack
+
+
+
+Terraform Ansible Docker Ubuntu 24.04 Nginx SSH YAML HCL
+
+
+
+Infrastructure Automation Architecture
+
+
+
+&#x20;            Terraform
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;         Docker Provider
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;         Ubuntu Container
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;          SSH Connectivity
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;           Ansible
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;        Configuration Tasks
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;         Nginx Installation
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;        Website Deployment
+
+&#x20;                |
+
+&#x20;                v
+
+&#x20;            Verification
+
+
+
 Terraform Implementation
-Docker provider configuration
-Infrastructure provisioning
-Terraform variables and outputs
-Reusable Terraform modules
-State management
-Infrastructure validation
 
-Important Commands:
+
+
+Configured Terraform Docker provider.
+
+
+
+Provisioned Ubuntu infrastructure using Docker.
+
+
+
+Implemented reusable Terraform modules.
+
+
+
+Managed infrastructure through variables and outputs.
+
+
+
+Executed Terraform initialization, validation, planning, and deployment.
+
+
+
+Verified infrastructure configuration and state.
+
+
+
+Important Commands
+
+
 
 cd terraform
- 
+
+
+
 terraform init
+
+
+
 terraform fmt -recursive
+
+
+
 terraform validate
+
+
+
 terraform plan
+
+
+
 terraform apply
+
+
+
 Ansible Implementation
-Inventory configuration
-SSH connectivity
-Automated package installation
-Application user management
-Nginx configuration
-Website deployment
 
-Execute Ansible Playbook:
 
-ansible-playbook \
-  -i ansible/inventory/hosts.ini \
-  ansible/playbooks/setup-server.yml
+
+Configured Ansible inventory.
+
+
+
+Established SSH connectivity with the target container.
+
+
+
+Automated package installation and configuration.
+
+
+
+Managed Nginx service configuration.
+
+
+
+Deployed website homepage through Ansible playbooks.
+
+
+
+Verified server configuration and web application accessibility.
+
+
+
+Execute Ansible Playbook
+
+
+
+ansible-playbook \\
+
+&#x20; -i ansible/inventory/hosts.ini \\
+
+&#x20; ansible/playbooks/setup-server.yml
+
+
+
 Project Results
 
-✅ Infrastructure provisioned using Terraform
-✅ Reusable Terraform module implemented
-✅ Ansible connectivity verified
-✅ Nginx configured automatically
-✅ Website deployment successfully verified
 
-6. ☸️ Kubernetes Administration & Nginx Deployment
 
-Project: https://github.com/dineshvaishnav8890/Davine-GitHub/tree/main/Week-7-Kubernetes
+Terraform infrastructure provisioning successfully verified.
 
-A hands-on Kubernetes project demonstrating container orchestration, application deployment, networking, configuration management, and scaling using Minikube.
 
-Technologies: Kubernetes, Minikube, Docker, kubectl, Nginx, YAML, Ubuntu
 
-Kubernetes Architecture
-User / Browser
-      |
-      v
-Minikube Cluster
-      |
-      v
-NodePort Service
-   (30080)
-      |
-      v
-Nginx Deployment
-      |
-      v
-  ReplicaSet
-      |
-  +---+---+
-  |   |   |
-  v   v   v
-Pod1 Pod2 Pod3
+Reusable Terraform module implemented.
+
+
+
+Ansible connectivity verified.
+
+
+
+Nginx configuration automated.
+
+
+
+Website deployment verified through HTTP access.
+
+
+
+Key Learning Outcome
+
+
+
+Developed practical knowledge of Infrastructure as Code, reusable modules, configuration management, SSH connectivity, and automated server provisioning.
+
+
+
+06\. ☸️ Kubernetes – Container Orchestration \& Nginx Deployment
+
+
+
+Project Repository: Explore Week 7 Kubernetes Project
+
+
+
+Overview
+
+
+
+A hands-on Kubernetes administration project demonstrating container orchestration, application deployment, networking, configuration management, and workload scaling using Minikube.
+
+
+
+Technology Stack
+
+
+
+Kubernetes Minikube Docker kubectl Nginx YAML Ubuntu
+
+
+
+Kubernetes Deployment Architecture
+
+
+
+&#x20;            User / Browser
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;           Minikube Cluster
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;            NodePort Service
+
+&#x20;               Port 30080
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;          Nginx Deployment
+
+&#x20;                  |
+
+&#x20;                  v
+
+&#x20;              ReplicaSet
+
+&#x20;                  |
+
+&#x20;            +-----+-----+
+
+&#x20;            |     |     |
+
+&#x20;            v     v     v
+
+&#x20;           Pod1  Pod2  Pod3
+
+
+
 Key Implementations
-Local Kubernetes cluster setup using Minikube
-Namespace creation and resource isolation
-Nginx Pod and Deployment configuration
-ReplicaSet management
-NodePort Service configuration
-ConfigMap and Secret management
-Application scaling from 1 to 3 replicas
-Kubernetes resource monitoring
+
+
+
+Local Kubernetes cluster setup using Minikube.
+
+
+
+Namespace creation and resource isolation.
+
+
+
+Nginx Pod deployment.
+
+
+
+Kubernetes Deployment and ReplicaSet management.
+
+
+
+NodePort Service configuration.
+
+
+
+ConfigMap and Secret resource management.
+
+
+
+Application scaling from one to three replicas.
+
+
+
+Kubernetes resource monitoring and troubleshooting.
+
+
+
 Implementation Commands
+
+
 
 Start Kubernetes Cluster
 
+
+
 minikube start --driver=docker
- 
+
+
+
 kubectl get nodes
+
+
 
 Create Namespace
 
+
+
 kubectl apply -f namespaces/namespace.yaml
 
-Deploy Nginx
+
+
+kubectl get namespaces
+
+
+
+Deploy Nginx Application
+
+
 
 kubectl apply -f pods/nginx-pod.yaml
- 
+
+
+
 kubectl apply -f deployments/nginx-deployment.yaml
+
+
+
+kubectl get pods -n week7-dev
+
+
 
 Expose Application
 
+
+
 kubectl apply -f services/nginx-service.yaml
- 
+
+
+
+kubectl get services -n week7-dev
+
+
+
 minikube service week7-nginx-service -n week7-dev --url
 
-Configure ConfigMap & Secret
+
+
+Configure ConfigMap \& Secret
+
+
 
 kubectl apply -f configmaps/nginx-config.yaml
- 
+
+
+
 kubectl apply -f secrets/app-secret.yaml
+
+
 
 Scale Deployment
 
-kubectl scale deployment week7-nginx-deployment \
-  --replicas=3 -n week7-dev
 
-Verify Resources
+
+kubectl scale deployment week7-nginx-deployment \\
+
+&#x20; --replicas=3 -n week7-dev
+
+
+
+Verify Kubernetes Resources
+
+
 
 kubectl get all -n week7-dev
-Kubernetes Project Results
-Resource	Status
-Minikube Cluster	✅ Running
-Namespace	✅ Created
-Nginx Pod	✅ Running
-Deployment	✅ 3/3 Replicas
-NodePort Service	✅ Configured
-ConfigMap	✅ Created
-Secret	✅ Created
-Nginx Application	✅ Accessible
 
-Outcome: Successfully deployed, exposed, managed, and scaled an Nginx application within a local Kubernetes environment.
 
-🛠️ Tools & Technologies
-Category	Technologies
-Operating Systems	Ubuntu Linux, Windows
-Version Control	Git, GitHub
-Containerization	Docker, Docker Compose
-Container Orchestration	Kubernetes
-Kubernetes Administration	Minikube, kubectl
-CI/CD	Jenkins, GitHub Webhooks
-Infrastructure as Code	Terraform
-Configuration Management	Ansible
-Programming	Python, Flask
-Scripting	Bash
-Testing	Pytest
-Web Server	Nginx
-Database	MySQL
-Image Registry	Docker Hub
-Networking	Docker Networks, Kubernetes Services
-Monitoring	Netdata
-Cloud & Hosting	AWS, Cloudflare, Hostinger
-🎯 Skills & Learning Outcomes
 
-Through these projects, I have developed practical knowledge of:
+kubectl get pods -o wide -n week7-dev
 
-Linux system administration and troubleshooting
-Git and GitHub version control workflows
-Docker image and container management
-Multi-container deployment using Docker Compose
-Jenkins CI/CD automation
-GitHub Webhook integration
-Python application testing
-Infrastructure provisioning using Terraform
-Configuration automation using Ansible
-Kubernetes cluster administration
-Kubernetes Pods, Deployments, and Services
-ConfigMaps and Secrets management
-Application scaling and workload management
-Infrastructure troubleshooting and automation
-🔐 Security Best Practices
 
-Security practices followed throughout these projects:
 
-Avoid committing passwords, tokens, and private keys.
-Exclude sensitive .env files from Git.
+kubectl get deployments -n week7-dev
+
+
+
+Project Results
+
+
+
+Kubernetes Resource
+
+
+
+Implementation
+
+
+
+Minikube Cluster
+
+
+
+Cluster setup and verification
+
+
+
+Namespace
+
+
+
+Resource isolation
+
+
+
+Nginx Pod
+
+
+
+Application deployment
+
+
+
+Deployment
+
+
+
+Replica management
+
+
+
+ReplicaSet
+
+
+
+Workload management
+
+
+
+NodePort Service
+
+
+
+Application exposure
+
+
+
+ConfigMap
+
+
+
+Configuration management
+
+
+
+Secret
+
+
+
+Sensitive configuration resource
+
+
+
+Key Learning Outcome
+
+
+
+Developed practical understanding of Kubernetes architecture, workload management, application networking, configuration resources, scaling, and cluster troubleshooting.
+
+
+
+🛠️ Technical Skills \& Tools
+
+
+
+Category
+
+
+
+Technologies
+
+
+
+Operating Systems
+
+
+
+Ubuntu Linux, Windows
+
+
+
+Version Control
+
+
+
+Git, GitHub
+
+
+
+Containerization
+
+
+
+Docker, Docker Compose
+
+
+
+Orchestration
+
+
+
+Kubernetes, Minikube, kubectl
+
+
+
+CI/CD
+
+
+
+Jenkins, GitHub Webhooks
+
+
+
+Infrastructure as Code
+
+
+
+Terraform
+
+
+
+Configuration Management
+
+
+
+Ansible
+
+
+
+Programming
+
+
+
+Python, Flask
+
+
+
+Scripting
+
+
+
+Bash
+
+
+
+Testing
+
+
+
+Pytest
+
+
+
+Web Server
+
+
+
+Nginx
+
+
+
+Database
+
+
+
+MySQL
+
+
+
+Container Registry
+
+
+
+Docker Hub
+
+
+
+Monitoring
+
+
+
+Netdata
+
+
+
+Networking
+
+
+
+Docker Networking, Kubernetes Services
+
+
+
+Cloud \& Hosting
+
+
+
+AWS, Cloudflare, Hostinger
+
+
+
+🔐 Security \& Best Practices
+
+
+
+Security and maintainability are important considerations throughout these projects.
+
+
+
+Avoid committing passwords, API tokens, and private keys.
+
+
+
+Exclude sensitive .env files from Git repositories.
+
+
+
 Protect Terraform state files and backups.
+
+
+
 Use secure SSH authentication.
-Avoid storing plaintext credentials in Ansible inventories.
-Never expose real Kubernetes Secret values.
+
+
+
 Apply least-privilege access wherever possible.
+
+
+
+Avoid exposing Kubernetes Secret values.
+
+
+
+Use appropriate configuration and access controls.
+
+
+
+Validate configurations before deploying services.
+
+
+
+📈 Skills \& Learning Outcomes
+
+
+
+Through these practical implementations, I have developed experience in:
+
+
+
+Linux system administration and troubleshooting.
+
+
+
+Git and GitHub version control workflows.
+
+
+
+Docker image building and container lifecycle management.
+
+
+
+Multi-container application deployment.
+
+
+
+Jenkins CI/CD pipeline automation.
+
+
+
+GitHub Webhook integration.
+
+
+
+Python application execution and automated testing.
+
+
+
+Terraform-based infrastructure provisioning.
+
+
+
+Ansible configuration management.
+
+
+
+Kubernetes cluster administration.
+
+
+
+Kubernetes Pods, Deployments, ReplicaSets, and Services.
+
+
+
+ConfigMaps and Secrets management.
+
+
+
+Application scaling and workload verification.
+
+
+
+Infrastructure automation and troubleshooting.
+
+
+
 🔮 Future Learning Roadmap
-Technology	Learning Goal
-Helm	Kubernetes application packaging
-Ingress / Gateway API	HTTP/HTTPS traffic routing
-Kubernetes HPA	Automatic application scaling
-Prometheus	Infrastructure monitoring
-Grafana	Monitoring dashboards
-Jenkins + Kubernetes	Automated Kubernetes deployments
-AWS	Cloud infrastructure deployment
-GitOps	Declarative deployment automation
+
+
+
+Continuously expanding my DevOps knowledge through advanced tools and practical implementations.
+
+
+
+Technology
+
+
+
+Learning Objective
+
+
+
+Helm
+
+
+
+Kubernetes package management
+
+
+
+Ingress / Gateway API
+
+
+
+Application traffic routing
+
+
+
+HPA
+
+
+
+Kubernetes autoscaling
+
+
+
+Prometheus
+
+
+
+Infrastructure monitoring
+
+
+
+Grafana
+
+
+
+Monitoring and visualization
+
+
+
+Argo CD
+
+
+
+GitOps-based deployments
+
+
+
+AWS
+
+
+
+Cloud infrastructure automation
+
+
+
+Jenkins + Kubernetes
+
+
+
+Automated application deployments
+
+
+
+Ansible Advanced
+
+
+
+Advanced configuration automation
+
+
+
 👨‍💻 About Me
+
+
+
 Dinesh Chand Vaishnav
 
-DevOps & Cloud Computing Enthusiast
 
-I am passionate about DevOps engineering, Linux administration, containerization, cloud infrastructure, and automation.
 
-Through hands-on projects, I continuously improve my technical knowledge and practical problem-solving skills.
+DevOps \& Cloud Computing Enthusiast
 
-🔗 Connect With Me
-GitHub: @dineshvaishnav8890
+
+
+I am passionate about DevOps engineering, Linux administration, cloud technologies, containerization, infrastructure automation, and CI/CD practices.
+
+
+
+I enjoy building practical projects, solving technical challenges, automating repetitive tasks, and continuously improving my knowledge of modern infrastructure technologies.
+
+
+
+My goal is to develop strong practical expertise in DevOps engineering and cloud infrastructure.
+
+
+
+🔗 Professional Profiles
+
+
+
+GitHub: github.com/dineshvaishnav8890
+
+
+
 LinkedIn: Dinesh Chand Vaishnav
-🚀 Learning • Building • Automating • Improving
 
-DevOps Engineering | Cloud Computing | Infrastructure Automation
-
-⭐ If you find this repository useful, consider giving it a star!
-
-Thank you for visiting my DevOps portfolio!
